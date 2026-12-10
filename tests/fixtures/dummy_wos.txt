@@ -1,0 +1,514 @@
+FN Invented test export. Every name, organisation, place, journal, identifier and number is made up.
+VR 1.0
+PT J
+AU Alder, M
+AF Alder, Mira
+TI Wage shares and the profit rate in a small open
+   economy
+SO JOURNAL OF APPLIED HETERODOX STUDIES
+LA English
+DT Article
+DE Profit rate; Capital accumulation
+ID PROFIT RATE; GROWTH
+AB An invented abstract about wage shares and profit rates in an imaginary
+   economy.
+C1 [Alder, Mira] Univ Exemplar, Sch Social Sci, Exemplar City 10001, Nowhere.
+OI Alder, Mira/0000-0001-0000-0001
+CR Marlowe J, 2009, J APPL HETERODOX STUD, V6, P210, DOI 10.9999/jahs.2009.006
+   [Anonymous], 2010, Statistical Yearbook of Nowhere
+TC 14
+Z9 15
+PU FICTIONAL ACADEMIC PRESS
+PD JUN
+PY 2015
+VL 12
+IS 2
+BP 101
+EP 120
+DI 10.9999/jahs.2015.012
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0001
+DA 2026-01-01
+ER
+
+PT J
+AU Alder, M
+   Smith, J
+AF Alder, Mira
+   Smith, Jane
+TI Measuring the wage share with invented national accounts
+SO REVIEW OF IMAGINARY POLITICAL ECONOMY
+LA English
+DT Article
+DE profit-rate; Wage share; Wage share
+ID GROWTH
+C1 [Alder, Mira; Smith, Jane] Univ Exemplar, Sch Social Sci, Exemplar City
+   10001, Nowhere.
+CR Marlowe J, 2009, J APPL HETERODOX STUD, V6, P210, DOI 10.9999/JAHS.2009.006
+   Ito H, 1998, PAC ECON REV, V4, P1, DOI [10.9999/per.1998.004, 10.9999/per.1998.005]
+TC 3
+Z9 3
+PY 2017
+DI 10.9999/ripe.2017.002
+WC Economics; Political Science
+SC Business & Economics; Government & Law
+UT WOS:DUMMY0002
+DA 2026-01-01
+ER
+
+PT J
+AU Alder, MA
+AF Alder, Mira A.
+TI A review of profit rate measurement in imaginary economies
+SO JOURNAL OF APPLIED HETERODOX STUDIES
+LA English
+DT Review
+DE Marx; Profit
+   Rate
+C1 [Alder, Mira A.] Imaginary State Univ, Dept Econ, Springfield, IL 62701 USA.
+OI Alder, Mira A./0000-0001-0000-0001
+CR Marlowe J, 2009, J APPL HETERODOX STUD, V6, P210, DOI 10.9999/jahs.2009.006
+TC 30
+Z9 31
+PY 2019
+DI 10.9999/jahs.2019.003
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0003
+DA 2026-01-01
+ER
+
+PT J
+AU Smith, J
+AF Smith, Jane
+TI Wage bargaining in a fictional conference setting
+SO PROCEEDINGS OF THE IMAGINARY ECONOMICS CONFERENCE
+LA English
+DT Article; Proceedings Paper
+DE Wage share
+C1 [Smith, Jane] Univ Exemplar, Sch Social Sci, Exemplar City 10001, Nowhere.
+TC 1
+Z9 1
+PY 2018
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0004
+DA 2026-01-01
+ER
+
+PT S
+AU Smith, J
+AF Smith, John
+TI Notes on placeholder labour markets
+SO PROCEEDINGS OF THE IMAGINARY ECONOMICS CONFERENCE
+LA English
+DT Proceedings Paper
+C1 [Smith, John] Inst Placeholder Res, Sample Town 20002, Faraway.
+TC 0
+Z9 0
+PY 2018
+DI 10.9999/piec.2018.005
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0005
+DA 2026-01-01
+ER
+
+PT B
+AU Brown, A
+AF Brown, Alex
+TI Capital in the handbook of invented economies
+SO HANDBOOK OF INVENTED ECONOMIES
+LA English
+DT Article; Book Chapter
+C1 [Brown, Alex] Univ Exemplar, Sch Social Sci, Exemplar City 10001, Nowhere.
+TC 2
+Z9 2
+PY 2016
+DI 10.9999/hie.2016.006
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0006
+DA 2026-01-01
+ER
+
+PT B
+AU Brown, A
+AF Brown, Alex
+TI Introduccion a una economia inventada
+SO MANUAL DE ECONOMIAS INVENTADAS
+LA Spanish
+DT Editorial Material; Book Chapter
+C1 [Brown, Alex] Univ Ejemplo, Fac Ciencias Econ, Ciudad Ejemplo, Nolandia.
+TC 0
+Z9 0
+PY 2016
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0007
+DA 2026-01-01
+ER
+
+PT J
+AU Castellano, L
+AF Castellano, Lucia
+TI A withdrawn study of imaginary cycles
+SO ANNALS OF SYNTHETIC ECONOMICS
+LA English
+DT Article; Retracted Publication
+C1 [Castellano, Lucia] Univ Placeholder, Dept Polit Econ, Sample Town 20002,
+   Faraway.
+TC 5
+Z9 5
+PY 2014
+DI 10.9999/ase.2014.008
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0008
+DA 2026-01-01
+ER
+
+PT J
+AU Castellano, L
+AF Castellano, Lucia
+TI A letter on invented history
+SO JOURNAL OF NOTIONAL HISTORY
+LA English
+DT Letter
+C1 [Castellano, Lucia] Univ Notional, Dept Hist, Notionton NT1 1AA, England.
+TC 0
+Z9 0
+PY 2020
+WC History
+SC History
+UT WOS:DUMMY0009
+DA 2026-01-01
+ER
+
+PT J
+AU Castellano, L
+AF Castellano, Lucia
+TI Correction to a letter on invented history
+SO JOURNAL OF NOTIONAL HISTORY
+LA English
+DT Correction
+C1 [Castellano, Lucia] Univ Placeholder, Dept Polit Econ, Sample Town 20002,
+   Faraway.
+   [Castellano, Lucia] Univ Notional, Dept Hist, Notionton NT1 1AA, England.
+TC 0
+Z9 0
+PY 2021
+WC History
+SC History
+UT WOS:DUMMY0010
+DA 2026-01-01
+ER
+
+PT J
+AU Gunnarsson, I
+AF Gunnarsson, Ingrid
+TI An early access article without a print year
+SO ANNALS OF SYNTHETIC ECONOMICS
+LA English
+DT Article; Early Access
+C1 [Gunnarsson, Ingrid] Inst Placeholder Res, Sample Town 20002, Faraway.
+TC 0
+Z9 0
+EA MAR 2023
+DI 10.9999/ase.2023.011
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0011
+DA 2026-01-01
+ER
+
+PT J
+AU Wang, J
+AF Wang, Jian
+TI Growth accounting in an invented coastal economy
+SO REVIEW OF IMAGINARY POLITICAL ECONOMY
+LA English
+DT Article
+C1 [Wang, Jian] Univ Exemplar, Sch Social Sci, Exemplar City 10001, Nowhere.
+OI Wang, Jian/0000-0002-0000-0001
+TC 4
+Z9 4
+EA NOV 2023
+PY 2024
+DI 10.9999/ripe.2024.012
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0012
+DA 2026-01-01
+ER
+
+PT J
+AU Wang, J
+AF Wang, Jian
+TI Industrial policy in an imaginary province
+SO PACIFIC ECONOMIC REVIEW OF NOWHERE
+LA English
+DT Article
+C1 [Wang, Jian] Univ Ficticia, Sch Econ, Beijing 100000, Peoples R China.
+OI Wang, Jian/0000-0002-0000-0002
+TC 7
+Z9 8
+PY 2022
+DI 10.9999/per.2022.013
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0013
+DA 2026-01-01
+ER
+
+PT J
+AU Wang, J
+AF Wang, Jian
+TI Abstract: provincial policy revisited
+SO PACIFIC ECONOMIC REVIEW OF NOWHERE
+LA English
+DT Meeting Abstract
+C1 [Wang, Jian] Univ Ficticia, Sch Econ, Beijing 100000, Peoples R China.
+TC 0
+Z9 0
+PY 2023
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0014
+DA 2026-01-01
+ER
+
+PT J
+AU Wang, J
+   Wang, J
+AF Wang, Jun
+   Wang, Jun
+TI Two authors with one name
+SO PACIFIC ECONOMIC REVIEW OF NOWHERE
+LA English
+DT Article
+C1 [Wang, Jun; Wang, Jun] Univ Ficticia, Sch Econ, Beijing 100000, Peoples R
+   China.
+TC 1
+Z9 1
+PY 2021
+DI 10.9999/per.2021.015
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0015
+DA 2026-01-01
+ER
+
+PT J
+AU Lee, K
+   Muller, H
+AF Lee, Kim
+   Müller, Hans
+TI Capital accumulation in the land of nowhere
+SO JOURNAL OF APPLIED HETERODOX STUDIES
+LA English
+DT Article
+DE Capital accumulation
+C1 [Lee, Kim; Müller, Hans] Univ Exemplar, Sch Social Sci, Exemplar City
+   10001, Nowhere.
+CR Marlowe J, 2009, J APPL HETERODOX STUD, V6, P210, DOI 10.9999/jahs.2009.006
+TC 2
+Z9 2
+PY 2020
+DI 10.9999/jahs.2020.016
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0016
+DA 2026-01-01
+ER
+
+PT J
+AU Lee, K
+AF Lee, Kim
+TI Review of an invented book on capital
+SO JOURNAL OF APPLIED HETERODOX STUDIES
+LA English
+DT Book Review
+TC 0
+Z9 0
+PY 2021
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0017
+DA 2026-01-01
+ER
+
+PT J
+AU Brown, A
+AF Brown, Alex
+TI Review of an invented handbook
+SO REVIEW OF IMAGINARY POLITICAL ECONOMY
+LA English
+DT Book Review
+TC 0
+Z9 0
+PY 2019
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0018
+DA 2026-01-01
+ER
+
+PT J
+AU Nguyen, T
+AF Nguyen, Thanh
+TI Editorial: a new imaginary journal
+SO ANNALS OF SYNTHETIC ECONOMICS
+LA English
+DT Editorial Material
+TC 0
+Z9 0
+PY 2018
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0019
+DA 2026-01-01
+ER
+
+PT J
+AU Nguyen, T
+AF Nguyen, Thanh
+TI Review of an invented textbook
+SO ANNALS OF SYNTHETIC ECONOMICS
+LA English
+DT Book Review
+TC 0
+Z9 0
+PY 2019
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0020
+DA 2026-01-01
+ER
+
+PT J
+AU 王, 伟
+   Muller, H
+   O'Brien, P
+AF 王, 伟
+   Muller, Hans
+   O’Brien, Pat
+TI Names in three scripts
+SO PACIFIC ECONOMIC REVIEW OF NOWHERE
+LA English
+DT Article
+C1 [王, 伟] Univ Ficticia, Sch Econ, Beijing 100000, Peoples R China.
+   [Muller, Hans; O’Brien, Pat] Univ Exemplar, Sch Social Sci, Exemplar City
+   10001, Nowhere.
+TC 3
+Z9 3
+PY 2022
+DI 10.9999/per.2022.021
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0021
+DA 2026-01-01
+ER
+
+PT B
+AU Okafor, N
+   Fong, W
+TI A chapter with unbracketed addresses
+SO HANDBOOK OF INVENTED ECONOMIES
+LA English
+DT Review; Book Chapter
+C1 Univ Ejemplo, Fac Ciencias Econ, Ciudad Ejemplo, Nolandia.
+   Imaginary State Univ, Dept Econ, Springfield, IL 62701 USA.
+TC 1
+Z9 1
+PY 2020
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0022
+DA 2026-01-01
+ER
+
+PT J
+AU Evans, H
+AF Evans, Hannah
+TI A record with a malformed ORCID
+SO JOURNAL OF NOTIONAL HISTORY
+LA English
+DT Article
+C1 [Evans, Hannah] Univ Notional, Dept Hist, Notionton NT1 1AA, England.
+OI Evans, Hannah/0000-0000-BAD; Nobody, Else/0000-0003-0000-0001
+TC 0
+Z9 0
+PY 2023
+DI 10.9999/jnh.2023.023
+WC History
+SC History
+UT WOS:DUMMY0023
+DA 2026-01-01
+ER
+
+PT J
+AU Hassan, O
+AF Hassan, Omar
+TI Retraction notice for a withdrawn study
+SO ANNALS OF SYNTHETIC ECONOMICS
+LA English
+DT Retraction
+C1 [Hassan, Omar] Univ Placeholder, Dept Polit Econ, Sample Town 20002,
+   Faraway.
+TC 0
+Z9 0
+PY 2015
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0024
+DA 2026-01-01
+ER
+
+PT J
+AU Fernandez, A
+AF Fernandez, Ana
+TI A record with only a publication date
+SO ANNALS OF SYNTHETIC ECONOMICS
+LA English
+DT Article
+C1 [Fernandez, Ana] Univ Ejemplo, Fac Ciencias Econ, Ciudad Ejemplo, Nolandia.
+TC 0
+Z9 0
+PD MAY 2021
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0025
+DA 2026-01-01
+ER
+
+PT J
+AU Ghost, A
+AF Ghost, Anon
+TI A record without an accession number
+SO ANNALS OF SYNTHETIC ECONOMICS
+DT Article
+PY 2020
+DA 2026-01-01
+ER
+
+PT S
+AU Smith, J
+AF Smith, John
+TI Notes on placeholder labour markets
+SO PROCEEDINGS OF THE IMAGINARY ECONOMICS CONFERENCE
+LA English
+DT Proceedings Paper
+C1 [Smith, John] Inst Placeholder Res, Sample Town 20002, Faraway.
+TC 0
+Z9 0
+PY 2018
+DI 10.9999/piec.2018.005
+WC Economics
+SC Business & Economics
+UT WOS:DUMMY0005
+DA 2026-01-01
+ER
+
+EF

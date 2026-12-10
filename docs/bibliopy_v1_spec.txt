@@ -1,0 +1,79 @@
+Bibliopy v1 Specification
+
+Goal
+
+Import Web of Science (WoS) plain-text exports into a deduplicated SQLite
+database, then ask analytical questions in plain English and inspect the
+generated SQL and results.
+
+1. Stack and Architecture
+
+- Python: 3.11+
+- Database: SQLite, with STRICT tables and analysis views
+- User interface: Streamlit
+- WoS parsing and normalization: Python modules in src/normalise.py
+- SQL validation: sqlglot-based read-only SELECT validation
+- AI client: OpenAI Python SDK, compatible with Google Gemini, OpenAI, and
+  other OpenAI-compatible endpoints
+- Retry behavior: tenacity retries the SQL-generation request
+- Tests: pytest
+
+2. Local Use and Data Handling
+
+- Start the app for local-only access with:
+  python -m streamlit run src/app.py --server.address 127.0.0.1 --server.port 8501
+- The application database is data/bibliopy.db.
+- Import WoS exports through the Streamlit file uploader. The current interface
+  accepts .txt files; UTF-8 files with a byte-order mark are supported.
+- Import is explicit: selecting a file does not ingest it until Import export
+  is pressed. The app reports records read, added, updated, merged as
+  duplicates, skipped, and flagged. Files with no WoS records are rejected.
+- File-content hashes make repeated imports idempotent.
+- The API key is entered in a masked field and held in the active Streamlit
+  session; it is not written to project files. The key is sent to the selected
+  AI provider when a query is run. Existing OPENAI_API_KEY or GEMINI_API_KEY
+  environment variables can prefill the field.
+- The provider, model, and (for custom providers) OpenAI-compatible base URL
+  are selected in the sidebar.
+- Do not expose the Streamlit server publicly without adding authentication,
+  TLS, and an appropriate secret-handling policy. The local-only command above
+  binds the service to this computer.
+
+3. Repository Layout
+
+- data/raw/: optional local source files; the app does not automatically import
+  a checked-in or pre-existing file from this directory
+- src/db/schema.sql and src/db/views.sql: database schema and analysis views
+- src/normalise.py: WoS parsing, normalization, and ingestion
+- src/agent/: LLM query generation and SQL guardrails
+- src/app.py: Streamlit interface
+- tests/: ingestion, WoS, SQL guard, AI client, and app tests
+
+4. Database and Analysis Surface
+
+- Missing values are represented as NULL where applicable.
+- The current LLM query surface consists of analysis_documents,
+  analysis_authorships, analysis_document_keywords, analysis_affiliations,
+  analysis_document_categories, and analysis_cited_references.
+- The application opens SQLite for ingestion and schema initialization, so the
+  database connection is writable. Generated analytical SQL is separately
+  validated as a read-only SELECT before execution.
+- Query results are limited by the application, and the generated SQL is shown
+  alongside the results for inspection.
+
+5. Ingestion and Deduplication
+
+- The supported import format is the WoS tagged plain-text export.
+- File hashes are recorded so importing identical content again is skipped.
+- Document/source/author/keyword normalization and duplicate handling are
+  performed during ingestion.
+- Records that require review, including records missing a year, are flagged
+  and included in the import summary.
+
+6. Scope and Follow-up
+
+- OpenAlex ingestion and a general multi-source YAML mapping pipeline are not
+  currently implemented.
+- Every query is recorded in the append-only QueryLog table (see README).
+- Cross-validation against an external bibliometrix baseline remains a
+  validation objective.
