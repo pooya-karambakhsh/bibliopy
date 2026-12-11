@@ -132,7 +132,7 @@ def test_invalid_sql_fails_once_with_its_real_message(conn, monkeypatch):
     monkeypatch.setattr(llm, "get_client", lambda **k: fake_client(
         ["SELECT * FROM Document"], calls))
     with pytest.raises(ValueError, match="analysis_"):
-        ask_with_audit(conn, "q", api_key="k")
+        ask_with_audit(conn, "q", api_key="k", model="m")
     assert len(calls) == 1
     error = conn.execute("SELECT error FROM QueryLog").fetchone()[0]
     assert error.startswith("ValueError: Only the analysis_")
@@ -146,7 +146,7 @@ def test_auth_errors_are_not_retried(conn, monkeypatch, no_wait):
     monkeypatch.setattr(llm, "get_client", lambda **k: fake_client(
         [error], calls))
     with pytest.raises(AuthenticationError):
-        ask_with_audit(conn, "q", api_key="k")
+        ask_with_audit(conn, "q", api_key="k", model="m")
     assert len(calls) == 1
 
 
@@ -157,7 +157,7 @@ def test_connection_errors_are_retried_then_succeed(conn, monkeypatch,
     monkeypatch.setattr(llm, "get_client", lambda **k: fake_client(
         [APIConnectionError(request=request),
          "SELECT COUNT(*) FROM analysis_documents"], calls))
-    answer = ask_with_audit(conn, "q", api_key="k")
+    answer = ask_with_audit(conn, "q", api_key="k", model="m")
     assert len(calls) == 2
     assert answer.result.rows == [(0,)]
 
@@ -168,7 +168,7 @@ def test_connection_errors_surface_unwrapped(conn, monkeypatch, no_wait):
     monkeypatch.setattr(llm, "get_client", lambda **k: fake_client(
         [APIConnectionError(request=request)], calls))
     with pytest.raises(APIConnectionError):
-        ask_with_audit(conn, "q", api_key="k")
+        ask_with_audit(conn, "q", api_key="k", model="m")
     assert len(calls) == 3
 
 

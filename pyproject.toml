@@ -23,6 +23,11 @@ test = [
 [tool.setuptools]
 package-dir = {"" = "src"}
 py-modules = ["app", "normalise"]
+# db holds only the SQL files that normalise.py loads from beside itself.
+packages = ["agent", "db"]
+
+[tool.setuptools.package-data]
+db = ["*.sql"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

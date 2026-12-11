@@ -52,10 +52,10 @@ def get_ai_settings() -> tuple[str, str | None, str]:
 
     if provider == "Google Gemini":
         base_url = "https://generativelanguage.googleapis.com/v1beta/openai"
-        default_model = os.getenv("GEMINI_MODEL") or "gemini-3.6-flash"
+        default_model = os.getenv("GEMINI_MODEL", "")
     elif provider == "OpenAI":
         base_url = "https://api.openai.com/v1"
-        default_model = os.getenv("OPENAI_MODEL") or "gpt-4o-mini"
+        default_model = os.getenv("OPENAI_MODEL", "")
     else:
         base_url = st.sidebar.text_input(
             "OpenAI-compatible base URL",
@@ -119,6 +119,11 @@ def main() -> None:
     if st.button("Run query"):
         if not api_key:
             st.warning("Enter an AI API key in the sidebar before running a query.")
+        elif not model:
+            st.warning(
+                "Enter a model name in the sidebar, from your provider's "
+                "current model list."
+            )
         else:
             try:
                 with st.spinner("Generating SQL and running the query..."):

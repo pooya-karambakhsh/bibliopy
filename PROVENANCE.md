@@ -4,4 +4,4 @@ I wrote blog posts about those issues on thinkhammerly.wordpress.com. They were 
 I began more seriously working on the project in September 2026. 
 No employer or client data, code, schemas or documents used.
 I did use Claude, Gemini, and GitHub CoPilot for coding the program. 
-As of 28/9/2026, the repo is still private as the project is not at a level to be presented to the public. 
+As of 28/9/2026, the repo was still private as the project was not at a level to be presented to the public. It was made public in December 2026. 

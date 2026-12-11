@@ -4,14 +4,20 @@ Bibliopy imports Web of Science (WoS) plain-text exports into a deduplicated
 SQLite database and lets you ask analytical questions in plain English. The
 app displays the generated SQL and its results.
 
+Bibliopy is not related to [BiblioPy](https://github.com/Greenwicher/BiblioPy),
+an earlier Python bibliometrics project.
+
 ## Requirements
 
 - Python 3.11 or later
 
 ## Install
 
+Bibliopy runs from a clone of this repository; it is not published to PyPI.
 From the repository root, create and activate a virtual environment, then
-install the project and its test dependencies:
+install the project and its test dependencies.
+
+On Windows (PowerShell):
 
 ```powershell
 py -m venv .venv
@@ -19,10 +25,12 @@ py -m venv .venv
 python -m pip install -e ".[test]"
 ```
 
-On macOS or Linux, activate the environment with:
+On macOS or Linux:
 
 ```sh
+python3 -m venv .venv
 source .venv/bin/activate
+python -m pip install -e ".[test]"
 ```
 
 ## Run Locally
@@ -88,9 +96,12 @@ query log) and re-import your exports.
 ## Configure AI Queries
 
 Choose Google Gemini, OpenAI, or a custom OpenAI-compatible provider in the
-sidebar. Enter the provider API key in the masked field; for a custom provider,
-also enter its base URL and model. Existing `OPENAI_API_KEY` or
-`GEMINI_API_KEY` environment variables can prefill the key field.
+sidebar. Enter the provider API key in the masked field and a model name from
+your provider's current model list; for a custom provider, also enter its base
+URL. Bibliopy has no built-in default model, so it never points at one the
+provider has retired. Existing `OPENAI_API_KEY` or `GEMINI_API_KEY`
+environment variables can prefill the key field, and `GEMINI_MODEL` or
+`OPENAI_MODEL` the model field.
 
 The app does not write the entered key to project files or environment
 variables. It is held in the active Streamlit session and sent to the selected
@@ -109,9 +120,9 @@ when a result was cut off. The analysis views are `analysis_documents`,
 `analysis_authorships`, `analysis_document_keywords`, `analysis_affiliations`,
 `analysis_document_categories` and `analysis_cited_references`.
 
-Connection, rate-limit and server errors from the provider are retried up to
-three times. Other errors, such as a bad key or invalid SQL, are shown at once
-with their own message.
+Requests that fail with a connection, rate-limit or server error are tried up
+to three times in total. Other errors, such as a bad key or invalid SQL, are
+shown at once with their own message.
 
 ## Query Log
 

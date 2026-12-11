@@ -54,6 +54,39 @@ def test_counts(dummy_conn):
                   "WHERE total_authors = 3") == 1  # 0021
 
 
+def raw_author_counts(text):
+    """AU lines per UT, counted straight from the export text.
+
+    Deliberately independent of normalise.parse_wos_plaintext, so the
+    ingested author counts are checked against the file, not against the
+    parser that produced them.
+    """
+    counts = {}
+    for record in text.split("\nER\n"):
+        lines = record.splitlines()
+        ut = next((ln[3:].strip() for ln in lines if ln.startswith("UT ")), None)
+        if not ut:
+            continue
+        n, in_au = 0, False
+        for ln in lines:
+            if ln.startswith("AU "):
+                in_au, n = True, n + 1
+            elif in_au and ln.startswith("   "):
+                n += 1
+            else:
+                in_au = False
+        counts[ut] = n
+    return counts
+
+
+def test_every_record_has_its_raw_author_count(dummy_conn, dummy_text):
+    expected = raw_author_counts(dummy_text)
+    stored = dict(rows(dummy_conn,
+                       "SELECT ut, total_authors FROM analysis_documents"))
+    assert len(stored) == 25
+    assert stored == expected
+
+
 # --- author identity ------------------------------------------------------
 
 def test_orcid_links_spellings_and_bridges_a_record_without_one(dummy_conn):

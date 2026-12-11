@@ -28,7 +28,9 @@ def test_generate_sql_handles_valid_select(monkeypatch):
 
     monkeypatch.setattr("agent.llm.get_client", lambda **kwargs: FakeClient())
 
-    sql = generate_sql("Show me the first five document titles", FakeConnection())
+    sql = generate_sql(
+        "Show me the first five document titles", FakeConnection(), model="test-model"
+    )
 
     assert sql == "SELECT title FROM analysis_documents LIMIT 5"
 
@@ -48,3 +50,11 @@ def test_get_client_requires_a_key(monkeypatch):
 
     with pytest.raises(ValueError, match="API key is required"):
         get_client()
+
+
+def test_generate_sql_requires_a_model(monkeypatch):
+    monkeypatch.delenv("OPENAI_MODEL", raising=False)
+    monkeypatch.delenv("GEMINI_MODEL", raising=False)
+    monkeypatch.setattr("agent.llm.get_client", lambda **kwargs: None)
+    with pytest.raises(ValueError, match="model name is required"):
+        generate_sql("anything", conn=None, api_key="k")

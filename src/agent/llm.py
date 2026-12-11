@@ -153,9 +153,13 @@ def generate_sql(
     api_key: str | None = None,
     base_url: str | None = None,
 ) -> str:
+    # No built-in default: a hard-coded model name goes stale when the
+    # provider retires it.
+    model_name = model or os.getenv("OPENAI_MODEL") or os.getenv("GEMINI_MODEL")
+    if not model_name:
+        raise ValueError("A model name is required (set it in the sidebar).")
     client = get_client(api_key=api_key, base_url=base_url)
     schema_context = build_schema_context(conn)
-    model_name = model or os.getenv("OPENAI_MODEL") or os.getenv("GEMINI_MODEL") or "gemini-3.6-flash"
 
     system_prompt = (
         "You are a careful SQL generator for SQLite. "
