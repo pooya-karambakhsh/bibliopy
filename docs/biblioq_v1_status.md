@@ -1,4 +1,4 @@
-# Bibliopy v1 status
+# BiblioQ v1 status
 
 ## Original intent
 
@@ -65,6 +65,6 @@ python -m streamlit run src/app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
 Upload a WoS `.txt` export and select **Import export** to add its records to
-`data/bibliopy.db`. Enter the AI provider settings in the sidebar before running
+`data/biblioq.db`. Enter the AI provider settings in the sidebar before running
 a natural-language query. Do not expose the app publicly without adding
 authentication and transport security.

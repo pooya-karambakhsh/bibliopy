@@ -1,11 +1,8 @@
-# Bibliopy
+# BiblioQ
 
-Bibliopy imports Web of Science (WoS) plain-text exports into a deduplicated
+BiblioQ imports Web of Science (WoS) plain-text exports into a deduplicated
 SQLite database and lets you ask analytical questions in plain English. The
 app displays the generated SQL and its results.
-
-Bibliopy is not related to [BiblioPy](https://github.com/Greenwicher/BiblioPy),
-an earlier Python bibliometrics project.
 
 ## Requirements
 
@@ -13,7 +10,7 @@ an earlier Python bibliometrics project.
 
 ## Install
 
-Bibliopy runs from a clone of this repository; it is not published to PyPI.
+BiblioQ runs from a clone of this repository; it is not published to PyPI.
 From the repository root, create and activate a virtual environment, then
 install the project and its test dependencies.
 
@@ -42,7 +39,7 @@ python -m streamlit run src/app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
 Open <http://127.0.0.1:8501> in a browser. The database is created at
-`data/bibliopy.db`.
+`data/biblioq.db`.
 
 ## Import WoS Data
 
@@ -90,7 +87,7 @@ nothing behind. The app does not automatically import files from `data/raw/`.
 ### Upgrading an older database
 
 Databases built before this author rule can't be converted in place. If the
-app reports an older schema, move or rename `data/bibliopy.db` (it keeps its
+app reports an older schema, move or rename `data/biblioq.db` (it keeps its
 query log) and re-import your exports.
 
 ## Configure AI Queries
@@ -98,7 +95,7 @@ query log) and re-import your exports.
 Choose Google Gemini, OpenAI, or a custom OpenAI-compatible provider in the
 sidebar. Enter the provider API key in the masked field and a model name from
 your provider's current model list; for a custom provider, also enter its base
-URL. Bibliopy has no built-in default model, so it never points at one the
+URL. BiblioQ has no built-in default model, so it never points at one the
 provider has retired. Existing `OPENAI_API_KEY` or `GEMINI_API_KEY`
 environment variables can prefill the key field, and `GEMINI_MODEL` or
 `OPENAI_MODEL` the model field.
@@ -126,7 +123,7 @@ shown at once with their own message.
 
 ## Query Log
 
-Every question is recorded in the `QueryLog` table of `data/bibliopy.db`: the
+Every question is recorded in the `QueryLog` table of `data/biblioq.db`: the
 time (UTC), question, generated SQL, outcome, row count, model, provider host,
 a hash of the analysis-view definitions, and a fingerprint of the imported
 files, so a result can be tied to the schema and data it was run on. The log is
@@ -134,7 +131,7 @@ append-only (updates and deletes are blocked by triggers), generated SQL cannot
 read it, and the API key is never stored. Use **Query history** in the app to
 view recent entries or download the full log as CSV.
 
-The log holds the text of your questions, so treat `data/bibliopy.db` as
+The log holds the text of your questions, so treat `data/biblioq.db` as
 sensitive if questions might include identifying details. Database files are
 gitignored.
 
@@ -152,13 +149,13 @@ gitignored.
 
 ## Project Notes
 
-- [Version 1 specification](docs/bibliopy_v1_spec.txt)
-- [Version 1 implementation status](docs/bibliopy_v1_status.md)
+- [Version 1 specification](docs/biblioq_v1_spec.txt)
+- [Version 1 implementation status](docs/biblioq_v1_status.md)
 
 OpenAlex ingestion and general multi-source mapping are not implemented yet.
 
 ## Licence
 
-Bibliopy's code is released under the [MIT Licence](LICENSE). It does not
+BiblioQ's code is released under the [MIT Licence](LICENSE). It does not
 cover Web of Science exports or other third-party data and services, which
 remain subject to their own terms.

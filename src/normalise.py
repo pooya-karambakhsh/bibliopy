@@ -82,7 +82,7 @@ def _prepare_schema_upgrade(conn: sqlite3.Connection) -> None:
         return
     if conn.execute("SELECT COUNT(*) FROM Document").fetchone()[0]:
         raise SchemaVersionError(
-            "This database was built with an older Bibliopy schema and its "
+            "This database was built with an older BiblioQ schema and its "
             "records can't be upgraded in place. Move or rename the database "
             "file (it keeps its QueryLog) and re-import your WoS exports."
         )

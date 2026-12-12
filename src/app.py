@@ -17,7 +17,7 @@ from normalise import (
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
-DB_PATH = DATA_DIR / "bibliopy.db"
+DB_PATH = DATA_DIR / "biblioq.db"
 
 
 def get_app_connection() -> object:
@@ -69,8 +69,8 @@ def get_ai_settings() -> tuple[str, str | None, str]:
 
 
 def main() -> None:
-    st.set_page_config(page_title="Bibliopy", page_icon="📚")
-    st.title("Bibliopy")
+    st.set_page_config(page_title="BiblioQ", page_icon="📚")
+    st.title("BiblioQ")
     st.caption("Ask a plain-English question and get an auditable SQL result.")
 
     try:
@@ -170,7 +170,7 @@ def main() -> None:
         st.download_button(
             "Download full query log (CSV)",
             data=export_csv(conn),
-            file_name="bibliopy_query_log.csv",
+            file_name="biblioq_query_log.csv",
             mime="text/csv",
         )
 

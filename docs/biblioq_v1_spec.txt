@@ -1,4 +1,4 @@
-Bibliopy v1 Specification
+BiblioQ v1 Specification
 
 Goal
 
@@ -22,7 +22,7 @@ generated SQL and results.
 
 - Start the app for local-only access with:
   python -m streamlit run src/app.py --server.address 127.0.0.1 --server.port 8501
-- The application database is data/bibliopy.db.
+- The application database is data/biblioq.db.
 - Import WoS exports through the Streamlit file uploader. The current interface
   accepts .txt files; UTF-8 files with a byte-order mark are supported.
 - Import is explicit: selecting a file does not ingest it until Import export
