@@ -156,3 +156,9 @@ gitignored.
 - [Version 1 implementation status](docs/bibliopy_v1_status.md)
 
 OpenAlex ingestion and general multi-source mapping are not implemented yet.
+
+## Licence
+
+Bibliopy's code is released under the [MIT Licence](LICENSE). It does not
+cover Web of Science exports or other third-party data and services, which
+remain subject to their own terms.
