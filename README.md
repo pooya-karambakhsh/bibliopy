@@ -108,8 +108,9 @@ expose it publicly without authentication and transport security.
 To write SQL, the AI provider receives your question, the analysis view and
 column names, a short note on each view, and the most common values of a few
 categorical columns (document types, languages, keyword and category types,
-author match methods and countries). No titles, abstracts or author names are
-sent.
+author match methods and countries). Titles, abstracts and author names from
+the database are not sent, and query results stay on your machine. Anything
+you type in your question is sent as written.
 
 Generated SQL is validated as a read-only `SELECT` before execution. Results
 are capped by **Maximum rows** in the sidebar (up to 1000), and the app says
